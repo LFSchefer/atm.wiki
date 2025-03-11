@@ -4,9 +4,12 @@ Welcome to the atm wiki!
 
 | Use case:  | request balance |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-
+| description  | un client vas au distributeur pour consulté le solde de sont compte |
+| acteurs  | le client et la machine (ATM) |
+| préconditions | être authentifier |
+| base case | 1. Choisir consulter sont compte |
+| base case | 2. Regarder le solde sur sont compte |
+| extensions | impossible de contacter la banque |
 
 ## CRC cards
 
