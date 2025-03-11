@@ -1,5 +1,21 @@
 Welcome to the atm wiki!
 
+## CRC cards
+
+![Capture d’écran 2025-03-11 143605](https://github.com/user-attachments/assets/8d7b4ba8-eef9-471c-b70e-ea88bffb312a)
+
+![Capture d’écran 2025-03-11 143616](https://github.com/user-attachments/assets/20d6cc66-1a98-42ca-b176-0ac1721fecb0)
+
+![Capture d’écran 2025-03-11 143629](https://github.com/user-attachments/assets/0cdbb06b-87a5-4af0-9eff-d456f57c882a)
+
+![Capture d’écran 2025-03-11 143639](https://github.com/user-attachments/assets/5fcc7482-a5a7-4783-b177-00d4080bf141)
+
+![Capture d’écran 2025-03-11 143655](https://github.com/user-attachments/assets/2a7b13c2-488d-49e7-9dfa-01131bc1a779)
+
+![Capture d’écran 2025-03-11 143710](https://github.com/user-attachments/assets/8370acea-7ebd-4029-87a0-2121cfb773c1)
+
 
 ## Class Diagram UML
+
+
 ![ATM (1)](https://github.com/user-attachments/assets/137253c2-6260-400d-a05f-374799af9252)
