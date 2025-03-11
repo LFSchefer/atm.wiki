@@ -1,5 +1,13 @@
 Welcome to the atm wiki!
 
+## Use case
+
+| Use case:  | request balance |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
+
 ## CRC cards
 
 ![Capture d’écran 2025-03-11 143605](https://github.com/user-attachments/assets/8d7b4ba8-eef9-471c-b70e-ea88bffb312a)
