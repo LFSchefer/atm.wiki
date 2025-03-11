@@ -2,14 +2,29 @@ Welcome to the atm wiki!
 
 ## Use case
 
-| Use case:  | request balance |
+| Cas d'utilisation:  | request balance |
 | ------------- | ------------- |
 | description  | un client vas au distributeur pour consulté le solde de sont compte |
 | acteurs  | le client et la machine (ATM) |
 | préconditions | être authentifier |
 | base case | 1. Choisir consulter sont compte |
-| base case | 2. Regarder le solde sur sont compte |
+| | 2. Regarder le solde sur sont compte |
 | extensions | impossible de contacter la banque |
+
+| Cas d'utilisation:  | request balance |
+| ------------- | ------------- |
+| description  | un client vas au distributeur pour retirer de l'argent |
+| acteurs  | le client et la machine (ATM) |
+| préconditions | être authentifier |
+| base case | 1. Choisir faire un retrait |
+| | 2. Entrer le montant souhaité |
+| | 3. Validation |
+| | 3. prendre l'argent |
+| extensions | impossible de contacter la banque |
+| | pas assez d'argent dans la machine |
+| | pas assez d'argent sur le compte |
+| | montant demander invalide |
+| | machine enrailler |
 
 ## CRC cards
 
