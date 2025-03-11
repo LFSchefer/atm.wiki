@@ -43,5 +43,6 @@ Welcome to the atm wiki!
 
 ## Class Diagram UML
 
+![ATM (2)](https://github.com/user-attachments/assets/7b2b579e-20a2-4f47-acc1-4b7040408c98)
 
-![ATM (1)](https://github.com/user-attachments/assets/137253c2-6260-400d-a05f-374799af9252)
+
