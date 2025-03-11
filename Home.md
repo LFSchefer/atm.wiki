@@ -2,7 +2,7 @@ Welcome to the atm wiki!
 
 ## Use case
 
-| Cas d'utilisation:  | request balance |
+| Cas d'utilisation:  | consulter le solde du compte |
 | ------------- | ------------- |
 | description  | un client vas au distributeur pour consulté le solde de sont compte |
 | acteurs  | le client et la machine (ATM) |
@@ -11,7 +11,7 @@ Welcome to the atm wiki!
 | | 2. Regarder le solde sur sont compte |
 | extensions | impossible de contacter la banque |
 
-| Cas d'utilisation:  | request balance |
+| Cas d'utilisation:  | faire un retrait |
 | ------------- | ------------- |
 | description  | un client vas au distributeur pour retirer de l'argent |
 | acteurs  | le client et la machine (ATM) |
